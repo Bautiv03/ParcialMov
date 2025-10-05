@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\viewmodels\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:viewmodels\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\views\\detailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:views\\detailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|c:\\users\\bautista\\onedrive\\escritorio\\visual code\\parcial\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC795967-89B2-463C-8761-AF38251F99BD}|Parcial.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:27:51.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvz0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:26:48.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T23:25:10.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\ViewModels\\DetailViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DetailViewModel.cs",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\ViewModels\\DetailViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:24:08.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\Views\\DetailPage.xaml",
+              "RelativeDocumentMoniker": "Views\\DetailPage.xaml",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\Views\\DetailPage.xaml",
+              "RelativeToolTip": "Views\\DetailPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T23:22:33.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Bautista\\OneDrive\\Escritorio\\Visual code\\Parcial\\Views\\MainPage.xaml",
+              "RelativeToolTip": "Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T23:21:38.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
